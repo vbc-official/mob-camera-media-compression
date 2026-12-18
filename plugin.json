@@ -1,0 +1,17 @@
+{
+  "name": "mob-camera-media-compression",
+  "displayName": "Mobile Camera Capture, Image Resizing, and Video Compression Pipelines (Luồng Chụp ảnh Camera Mobile, Đổi kích thước Ảnh và Nén Video)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-camera-media-compression",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mobile Camera Capture, Image Resizing, and Video Compression Pipelines | Luồng Chụp ảnh Camera Mobile, Đổi kích thước Ảnh và Nén Video - Thiết kế luồng chụp camera tiết kiệm bộ nhớ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-camera-media-compression (Luồng Chụp ảnh Camera Mobile, Đổi kích thước Ảnh và Nén Video) to my current task",
+    "Validate inputs and checklist for mob-camera-media-compression"
+  ]
+}
